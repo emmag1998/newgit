@@ -15,6 +15,11 @@ library(here)
 homicides <- read_csv(here("data", "homicide-data.csv"))
 ```
 
+```{r}
+baltimore <- homicides %>% 
+  filter(city == "Baltimore") 
+nrow(baltimore)
+```
 
 
 
