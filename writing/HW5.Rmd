@@ -20,6 +20,11 @@ baltimore <- homicides %>%
   filter(city == "Baltimore") 
 nrow(baltimore)
 ```
+```{r}
+baltimore <- homicides %>% 
+  filter (city == "Baltimore") %>% 
+  mutate(reported_data = ymd(reported_date))
+```
 
 
 
