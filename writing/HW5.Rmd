@@ -6,7 +6,8 @@ date: "2026-12-4"
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
-```
+``` 
+#Commit 1
 ```{r} 
 install.packages("here")
 library(tidyverse) 
@@ -14,16 +15,25 @@ library(lubridate)
 library(here) 
 homicides <- read_csv(here("data", "homicide-data.csv"))
 ```
-
+#Commit 2
 ```{r}
 baltimore <- homicides %>% 
   filter(city == "Baltimore") 
 nrow(baltimore)
 ```
+#Commit 3
 ```{r}
 baltimore <- homicides %>% 
   filter (city == "Baltimore") %>% 
   mutate(reported_data = ymd(reported_date))
+```
+#Commit 4 
+```{r}
+baltimore <- homicides %>% 
+  filter(city == "Baltimore") %>% 
+  mutate(reported_date = ymd(reported_date), 
+         month_date = floor_date(reported_date, unit = "month")) %>% 
+  count(month_date, name = "homicides")
 ```
 
 
