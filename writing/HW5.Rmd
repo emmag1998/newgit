@@ -35,6 +35,15 @@ baltimore <- homicides %>%
          month_date = floor_date(reported_date, unit = "month")) %>% 
   count(month_date, name = "homicides")
 ```
+#Commit 5 
+```{r}
+baltimore <- homicides %>%
+  filter(city == "Baltimore") %>%
+  mutate(reported_date = ymd(reported_date),
+         month_date = floor_date(reported_date, unit = "month")) %>%
+  count(month_date, name = "homicides") %>%
+  mutate(season = if_else(month(month_date) %in% 5:10, "Summer", "Winter"))
+```
 
 
 
