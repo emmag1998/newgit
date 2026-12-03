@@ -45,5 +45,6 @@ baltimore <- homicides %>%
   mutate(season = if_else(month(month_date) %in% 5:10, "Summer", "Winter"))
 ```
 
+#Commit 6  
 
 
