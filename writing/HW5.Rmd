@@ -55,7 +55,16 @@ ggplot(baltimore, aes(x = month_date, y = homicides)) +
 ```{r}
 ggplot(baltimore, aes(x = month_date, y = homicides)) + 
   geom_col(aes(fill = season)) + 
-  scale_fill_manual(values = c(Summer = "lightgray"))
+  scale_fill_manual(values = c(Summer = "lightgray", Winter = "lightblue"))
+```
+#Commit 8 
+```{r}
+library(lubridate)
+ggplot(baltimore, aes(x = month_date, y = homicides)) +
+  geom_col(aes(fill = season)) +
+  geom_vline(xintercept = arrest_date, color = "red",
+             linetype = "dashed", linewidth = 1.5) +
+  scale_fill_manual(values = c(Summer = "lightgray", Winter = "lightblue"))
 ```
 
 
