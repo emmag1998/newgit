@@ -66,5 +66,11 @@ ggplot(baltimore, aes(x = month_date, y = homicides)) +
              linetype = "dashed", linewidth = 1.5) +
   scale_fill_manual(values = c(Summer = "lightgray", Winter = "lightblue"))
 ```
+#Commit 9 
+```{r}
+annotate("text", x = arrest_date, y = 42, 
+         label = "Arrest of\nFreddie Gray", 
+         hjust = 1.05, color = "white", size = 4)
+```
 
 
