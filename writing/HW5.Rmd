@@ -46,5 +46,16 @@ baltimore <- homicides %>%
 ```
 
 #Commit 6  
+```{r}
+library(ggplot2)
+ggplot(baltimore, aes(x = month_date, y = homicides)) + 
+  geom_col() 
+```
+#Commit 7 
+```{r}
+ggplot(baltimore, aes(x = month_date, y = homicides)) + 
+  geom_col(aes(fill = season)) + 
+  scale_fill_manual(values = c(Summer = "lightgray"))
+```
 
 
