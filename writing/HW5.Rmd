@@ -70,7 +70,9 @@ ggplot(baltimore, aes(x = month_date, y = homicides)) +
          hjust = 1.05, color = "white", size = 4) + 
   geom_smooth(method = "loess", span = 0.1, se = FALSE) + 
   labs(title = "Homicides in Baltimore, MD", 
-       x = "Date", y = "Monthly homicides", fill = NULL)
+       x = "Date", y = "Monthly homicides", fill = NULL) + 
+  theme_dark() + 
+  theme(legend.position = "bottom")
 ```
 
 #Commit 10
