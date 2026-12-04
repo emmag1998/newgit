@@ -68,7 +68,9 @@ ggplot(baltimore, aes(x = month_date, y = homicides)) +
   annotate("text", x = arrest_date, y = 42, 
          label = "Arrest of\nFreddie Gray", 
          hjust = 1.05, color = "white", size = 4) + 
-  geom_smooth(method = "loess", span = 0.1, se = FALSE)
+  geom_smooth(method = "loess", span = 0.1, se = FALSE) + 
+  labs(title = "Homicides in Baltimore, MD", 
+       x = "Date", y = "Monthly homicides", fill = NULL)
 ```
 
 #Commit 10
