@@ -76,6 +76,6 @@ ggplot(baltimore, aes(x = month_date, y = homicides)) +
 ggsave(here::here("figures", "baltimore_homicides.png"), 
        width = 10, height = 3.5)
 ```
-
+#Homicides appear to be more frequent during the warmer months according to this plot. Following the arrest of Freddie Gray, there was a sharp increase in homicides. Although there was a slight drop in the years following, homicides remained higher after his arrest than in any of the recorded years leading up to his arrest. 
 
 
