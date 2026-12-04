@@ -72,11 +72,10 @@ ggplot(baltimore, aes(x = month_date, y = homicides)) +
   labs(title = "Homicides in Baltimore, MD", 
        x = "Date", y = "Monthly homicides", fill = NULL) + 
   theme_dark() + 
-  theme(legend.position = "bottom")
+  theme(legend.position = "bottom") 
+ggsave(here::here("figures", "baltimore_homicides.png"), 
+       width = 10, height = 3.5)
 ```
 
-#Commit 10
-```{r}
-geom_smooth(method = "losses", span = 0.1, se = FALSE)
-```
+
 
